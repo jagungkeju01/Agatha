@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07101e">
+  <meta name="description" content="Berita teknologi terbaru dari seluruh dunia, dirangkum dalam satu ruang informasi.">
+  <title>WORLD — Technology Topics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="topics-news.css">
+</head>
+<body class="topics-page">
+  <div class="topics-backdrop" aria-hidden="true"></div>
+
+  <!-- Navbar mempertahankan struktur dan tombol navigasi homepage -->
+  <header class="navbar">
+    <a class="brand" href="index.html" aria-label="World home">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span>WORLD<span class="brand-dot">.</span></span>
+    </a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html#overview">Overview</a>
+      <a href="#latest" aria-current="page">Topics</a>
+      <a href="explore.html">Explore</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main class="topics-main">
+    <section class="topics-intro">
+      <div class="eyebrow"><span class="eyebrow-dot"></span> WORLD TECHNOLOGY MONITOR</div>
+      <div class="intro-grid">
+        <div>
+          <p class="kicker">01 / THE TECHNOLOGY DESK</p>
+          <h1>Teknologi yang<br><em>membentuk dunia.</em></h1>
+          <p class="intro-copy">Ikuti perkembangan kecerdasan buatan, inovasi digital, sains, keamanan siber, dan teknologi masa depan melalui berita pilihan dari berbagai sumber.</p>
+        </div>
+        <aside class="intro-note">
+          <span class="note-label">LIVE NEWS FEED</span>
+          <strong>Informasi bergerak.<br>Perspektif tetap jernih.</strong>
+          <span class="note-small">Pembaruan otomatis setiap 5 menit</span>
+        </aside>
+      </div>
+      <div class="intro-bottom"><span>INDEPENDENT TECHNOLOGY OVERVIEW</span><span>INDONESIA / GLOBAL</span></div>
+    </section>
+
+    <section class="news-section" id="latest">
+      <div class="section-topline">
+        <div>
+          <p class="kicker">02 / LATEST UPDATES</p>
+          <h2>Berita <em>terbaru.</em></h2>
+        </div>
+        <div class="feed-tools">
+          <span class="live-indicator"><i></i> LIVE FEED</span>
+          <button class="refresh-button" id="refresh-news" type="button" aria-label="Perbarui berita sekarang">↻ <span>Perbarui</span></button>
+        </div>
+      </div>
+
+      <div class="news-status" id="news-status" role="status" aria-live="polite">
+        <span class="loading-mark"></span> Menghubungkan ke sumber berita teknologi...
+      </div>
+
+      <div class="category-filter" id="category-filter" aria-label="Filter kategori berita">
+        <button class="filter-chip active" type="button" data-category="Semua">Semua</button>
+        <button class="filter-chip" type="button" data-category="AI & Robotika">AI &amp; Robotika</button>
+        <button class="filter-chip" type="button" data-category="Gadget">Gadget</button>
+        <button class="filter-chip" type="button" data-category="Sains">Sains</button>
+        <button class="filter-chip" type="button" data-category="Digital">Digital</button>
+      </div>
+
+      <div class="featured-news" id="featured-news" aria-live="polite"></div>
+      <div class="news-grid" id="news-grid" aria-live="polite"></div>
+      <div class="empty-state" id="empty-state" hidden>
+        <span>◌</span>
+        <h3>Berita belum dapat dimuat.</h3>
+        <p>Periksa koneksi internet, lalu coba perbarui kembali. Sumber berita eksternal terkadang membatasi akses sementara.</p>
+        <button class="refresh-button" type="button" id="retry-news">Coba lagi ↗</button>
+      </div>
+      <p class="source-note">Berita dan ringkasan berasal dari penerbit aslinya. Pilih judul untuk membaca artikel lengkap di situs sumber.</p>
+    </section>
+
+    <section class="topics-footer" id="about">
+      <span class="kicker">03 / WORLD IN CONTEXT</span>
+      <p>Teknologi bukan sekadar tentang apa yang baru, tetapi bagaimana perubahan itu membentuk kehidupan manusia.</p>
+      <a href="index.html">Kembali ke halaman utama ↗</a>
+    </section>
+  </main>
+
+  <footer class="page-footer"><span>WORLD<span class="brand-dot">.</span></span><span>INFORMATION, IN CONTEXT — 2026</span></footer>
+
+  <script src="script.js"></script>
+  <script src="news.js"></script>
+</body>
+</html>
