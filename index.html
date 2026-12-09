@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07101e">
+  <meta name="description" content="A clearer perspective on the forces shaping our world.">
+  <title>WORLD — A Global Perspective</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="hero">
+    <div class="backdrop"></div>
+    <div class="shade"></div>
+
+    <header class="navbar">
+      <a class="brand" href="index.html" aria-label="World home">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>WORLD<span class="brand-dot">.</span></span>
+      </a>
+
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#overview">Overview</a>
+        <a href="#topics">Topics</a>
+        <a href="#about">About</a>
+        <a class="nav-cta" href="world.html">Enter World <span>↗</span></a>
+        <a href="insight.html">INSIGHT</a>
+      </nav>
+    </header>
+
+    <section class="hero-content" id="overview">
+      <div class="eyebrow"><span class="eyebrow-dot"></span> A broader view of our changing planet</div>
+
+      <a class="headline-link" href="world.html" aria-label="Enter the World page">
+        <h1>Understand the world.<br>See <em>what comes next.</em></h1>
+      </a>
+
+      <p class="intro">A considered view of the events, ideas, and forces<br class="desktop-break"> shaping our shared future.</p>
+
+      <form class="search-bar" id="topic-form">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input id="topic-input" type="text" placeholder="Explore a topic or region..." aria-label="Explore a topic or region">
+        <button type="submit">Explore <span>↗</span></button>
+      </form>
+
+      <p class="search-note" id="search-note">Politics&nbsp;&nbsp; · &nbsp;&nbsp;Economy&nbsp;&nbsp; · &nbsp;&nbsp;Climate&nbsp;&nbsp; · &nbsp;&nbsp;Technology</p>
+    </section>
+
+    <footer class="hero-footer" id="topics">
+      <span class="footer-caption">A GLOBAL PERSPECTIVE</span>
+      <span class="footer-line"></span>
+      <span class="footer-caption">INFORMATION, IN CONTEXT</span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
