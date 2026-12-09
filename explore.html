@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07101e">
+  <meta name="description" content="Jelajahi tren teknologi, simulasikan dampaknya, dan simpan topik pilihanmu di WORLD.">
+  <title>WORLD — Explore</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="topics-news.css">
+  <link rel="stylesheet" href="explore.css">
+</head>
+<body class="topics-page explore-page">
+  <div class="explore-backdrop" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <a class="brand" href="index.html" aria-label="World home">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span>WORLD<span class="brand-dot">.</span></span>
+    </a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html#overview">Overview</a>
+      <a href="world.html#latest">Topics</a>
+      <a href="explore.html" aria-current="page">Explore</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main class="explore-main">
+    <section class="explore-hero">
+      <p class="eyebrow"><span class="eyebrow-dot"></span> 03 / WORLD INTERACTIVE SPACE</p>
+      <p class="explore-index">DISCOVER · TEST · KEEP TRACK</p>
+      <h1>Jangan hanya mengikuti perubahan.<br><em>Jelajahi dampaknya.</em></h1>
+      <p class="explore-lead">WORLD Explore adalah ruang belajar interaktif untuk memahami teknologi yang sedang membentuk dunia. Telusuri enam bidang penting, lihat dampaknya dari sudut pandang pelajar maupun masyarakat, simpan topik yang ingin dipantau, lalu uji pemahamanmu melalui kuis yang selalu dapat diacak kembali.</p>
+      <div class="explore-hero-meta"><span>WORLD EXPLORER</span><span>YOUR PERSONAL TECHNOLOGY DESK</span></div>
+    </section>
+
+    <section class="explore-section" id="signals">
+      <div class="explore-section-head">
+        <div><p class="kicker">01 / SIGNAL RADAR</p><h2>Jelajahi <em>gelombang teknologi.</em></h2></div>
+        <p class="section-aside">Jelajahi enam bidang yang berpengaruh terhadap masa depan. Buka setiap kartu untuk membaca konteks, peluang, tantangan, dan alasan mengapa topik tersebut layak kamu ikuti.</p>
+      </div>
+      <div class="signal-toolbar">
+        <label class="signal-search"><span aria-hidden="true">⌕</span><input id="signal-search" type="search" placeholder="Cari topik, misalnya AI atau energi..." aria-label="Cari topik teknologi"></label>
+        <div class="signal-filters" id="signal-filters" aria-label="Filter sinyal">
+          <button class="signal-filter active" type="button" data-filter="Semua">Semua</button>
+          <button class="signal-filter" type="button" data-filter="Digital">Digital</button>
+          <button class="signal-filter" type="button" data-filter="Sains">Sains</button>
+          <button class="signal-filter" type="button" data-filter="Lingkungan">Lingkungan</button>
+        </div>
+      </div>
+      <div class="signal-grid" id="signal-grid">
+        <article class="signal-card" data-category="Digital" data-search="kecerdasan buatan ai robotika otomatisasi">
+          <div class="signal-card-top"><span>01 / DIGITAL</span><span class="signal-icon">✳</span></div>
+          <h3>Kecerdasan buatan</h3><p>Kecerdasan buatan membantu manusia mengolah informasi, mengenali pola, membuat konten, dan menyelesaikan tugas. Perkembangannya membawa peluang besar sekaligus tantangan tentang akurasi, etika, privasi, dan peran manusia.</p>
+          <button class="signal-open" type="button" data-signal="ai" aria-expanded="false">Lihat perspektif <span>↗</span></button>
+          <div class="signal-detail" id="detail-ai" hidden><strong>Mengapa penting?</strong><p>AI dapat mempercepat pekerjaan dan membuka cara baru untuk memecahkan masalah. Tantangannya meliputi akurasi, privasi, bias, dan perubahan kebutuhan keterampilan manusia.</p><span class="detail-tag">Kata kunci: produktivitas · etika · literasi digital</span></div>
+          <button class="save-signal" type="button" data-save="ai" aria-pressed="false">＋ Simpan ke watchlist</button>
+        </article>
+        <article class="signal-card" data-category="Digital" data-search="semikonduktor chip komputer prosesor perangkat">
+          <div class="signal-card-top"><span>02 / DIGITAL</span><span class="signal-icon">▦</span></div>
+          <h3>Semikonduktor</h3><p>Semikonduktor adalah fondasi chip pada ponsel, komputer, kendaraan, perangkat medis, dan pusat data. Kemampuan memproduksi chip yang efisien turut memengaruhi industri, ekonomi, dan persaingan teknologi global.</p>
+          <button class="signal-open" type="button" data-signal="chips" aria-expanded="false">Lihat perspektif <span>↗</span></button>
+          <div class="signal-detail" id="detail-chips" hidden><strong>Mengapa penting?</strong><p>Pasokan chip memengaruhi industri global. Inovasi desain dan proses produksi dapat meningkatkan performa perangkat, sementara rantai pasoknya berkaitan erat dengan ekonomi dan geopolitik.</p><span class="detail-tag">Kata kunci: chip · manufaktur · rantai pasok</span></div>
+          <button class="save-signal" type="button" data-save="chips" aria-pressed="false">＋ Simpan ke watchlist</button>
+        </article>
+        <article class="signal-card" data-category="Lingkungan" data-search="energi bersih baterai surya kendaraan listrik">
+          <div class="signal-card-top"><span>03 / LINGKUNGAN</span><span class="signal-icon">◉</span></div>
+          <h3>Energi generasi baru</h3><p>Baterai modern, panel surya, turbin angin, dan jaringan listrik pintar membantu mengubah cara energi diproduksi serta digunakan. Inovasi ini penting untuk efisiensi, ketahanan energi, dan pengurangan emisi.</p>
+          <button class="signal-open" type="button" data-signal="energy" aria-expanded="false">Lihat perspektif <span>↗</span></button>
+          <div class="signal-detail" id="detail-energy" hidden><strong>Mengapa penting?</strong><p>Teknologi energi dapat membantu mengurangi emisi dan memperluas akses listrik. Dampaknya bergantung pada biaya, bahan baku, penyimpanan, infrastruktur, dan pengelolaan limbah.</p><span class="detail-tag">Kata kunci: baterai · surya · efisiensi</span></div>
+          <button class="save-signal" type="button" data-save="energy" aria-pressed="false">＋ Simpan ke watchlist</button>
+        </article>
+        <article class="signal-card" data-category="Sains" data-search="bioteknologi kesehatan genom riset medis">
+          <div class="signal-card-top"><span>04 / SAINS</span><span class="signal-icon">⌬</span></div>
+          <h3>Bioteknologi</h3><p>Perpaduan biologi, rekayasa, dan komputasi membuka kemungkinan baru dalam diagnosis, pengembangan obat, pertanian, serta pengolahan pangan. Setiap penerapan tetap membutuhkan bukti ilmiah dan pengawasan keselamatan.</p>
+          <button class="signal-open" type="button" data-signal="bio" aria-expanded="false">Lihat perspektif <span>↗</span></button>
+          <div class="signal-detail" id="detail-bio" hidden><strong>Mengapa penting?</strong><p>Bioteknologi dapat membantu diagnosis, pengembangan obat, dan pertanian. Penerapannya membutuhkan pengujian ilmiah, pengawasan keselamatan, dan pertimbangan etika.</p><span class="detail-tag">Kata kunci: genom · riset · keselamatan</span></div>
+          <button class="save-signal" type="button" data-save="bio" aria-pressed="false">＋ Simpan ke watchlist</button>
+        </article>
+        <article class="signal-card" data-category="Digital" data-search="keamanan siber privasi data enkripsi">
+          <div class="signal-card-top"><span>05 / DIGITAL</span><span class="signal-icon">⌑</span></div>
+          <h3>Keamanan siber</h3><p>Aktivitas belajar, bekerja, berbelanja, dan berkomunikasi semakin bergantung pada layanan digital. Keamanan siber membantu melindungi identitas, informasi pribadi, infrastruktur, dan kepercayaan pengguna.</p>
+          <button class="signal-open" type="button" data-signal="cyber" aria-expanded="false">Lihat perspektif <span>↗</span></button>
+          <div class="signal-detail" id="detail-cyber" hidden><strong>Mengapa penting?</strong><p>Keamanan siber melindungi identitas, layanan publik, dan aktivitas ekonomi. Kebiasaan kata sandi kuat, autentikasi berlapis, pembaruan perangkat, dan kewaspadaan phishing adalah fondasi penting.</p><span class="detail-tag">Kata kunci: privasi · enkripsi · perlindungan data</span></div>
+          <button class="save-signal" type="button" data-save="cyber" aria-pressed="false">＋ Simpan ke watchlist</button>
+        </article>
+        <article class="signal-card" data-category="Sains" data-search="komputasi kuantum quantum komputer riset">
+          <div class="signal-card-top"><span>06 / SAINS</span><span class="signal-icon">⌘</span></div>
+          <h3>Komputasi kuantum</h3><p>Komputasi kuantum memanfaatkan prinsip fisika kuantum untuk memproses informasi dengan pendekatan berbeda dari komputer biasa. Teknologi ini masih berkembang dan diteliti untuk masalah tertentu seperti simulasi material dan optimasi.</p>
+          <button class="signal-open" type="button" data-signal="quantum" aria-expanded="false">Lihat perspektif <span>↗</span></button>
+          <div class="signal-detail" id="detail-quantum" hidden><strong>Mengapa penting?</strong><p>Komputer kuantum masih menghadapi tantangan stabilitas dan koreksi kesalahan. Potensi penggunaannya sedang diteliti, misalnya pada simulasi material dan optimasi tertentu.</p><span class="detail-tag">Kata kunci: qubit · riset · komputasi</span></div>
+          <button class="save-signal" type="button" data-save="quantum" aria-pressed="false">＋ Simpan ke watchlist</button>
+        </article>
+      </div>
+      <p class="no-signals" id="no-signals" hidden>Tidak ada topik yang cocok. Coba kata kunci lain.</p>
+    </section>
+
+    <section class="explore-section impact-section">
+      <div class="explore-section-head">
+        <div><p class="kicker">02 / IMPACT LENS</p><h2>Lihat dari <em>sudut pandangmu.</em></h2></div>
+        <p class="section-aside">Gunakan Impact Lens untuk menghubungkan inovasi dengan kehidupan nyata. Pilih satu bidang teknologi dan peran yang paling dekat denganmu untuk membaca contoh manfaat, risiko, serta kebiasaan bijak yang dapat diterapkan.</p>
+      </div>
+      <div class="impact-panel">
+        <div class="impact-controls">
+          <label>Bidang teknologi
+            <select id="impact-topic"><option value="ai">Kecerdasan buatan</option><option value="cyber">Keamanan siber</option><option value="energy">Energi bersih</option><option value="chips">Semikonduktor</option></select>
+          </label>
+          <label>Sudut pandang
+            <select id="impact-role"><option value="student">Pelajar</option><option value="creator">Kreator / pekerja</option><option value="community">Masyarakat umum</option></select>
+          </label>
+          <button class="impact-button" id="show-impact" type="button">Lihat dampak <span>↗</span></button>
+        </div>
+        <div class="impact-result" id="impact-result" aria-live="polite">
+          <span class="result-label">YOUR IMPACT LENS</span>
+          <h3>Teknologi dari perspektif pelajar.</h3>
+          <p>Pilih bidang dan sudut pandang, lalu tekan “Lihat dampak” untuk mendapatkan contoh yang relevan.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="explore-section watch-section">
+      <div class="explore-section-head">
+        <div><p class="kicker">03 / PERSONAL WATCHLIST</p><h2>Topik yang ingin <em>kamu ikuti.</em></h2></div>
+        <p class="section-aside">Bangun daftar pantauan pribadi dengan menyimpan topik yang ingin kamu pelajari lebih lanjut. Daftar tersimpan secara lokal di browser pada perangkat ini dan dapat dihapus kapan saja.</p>
+      </div>
+      <div class="watch-panel">
+        <div class="watch-heading"><div><span class="result-label">SAVED SIGNALS</span><strong id="watch-count">0 topik tersimpan</strong></div><button type="button" id="clear-watchlist" class="clear-watch">Hapus semua</button></div>
+        <div class="watch-list" id="watch-list"><p class="watch-empty">Belum ada topik tersimpan. Pilih “Simpan ke watchlist” pada salah satu kartu di atas.</p></div>
+      </div>
+    </section>
+
+    <section class="explore-section quiz-section">
+      <div class="explore-section-head">
+        <div><p class="kicker">04 / QUICK KNOWLEDGE CHECK</p><h2>Uji wawasan <em>teknologimu.</em></h2></div>
+        <p class="section-aside">Selesaikan 10 pertanyaan dalam satu sesi. WORLD memiliki bank soal yang lebih luas dan akan memilih pertanyaan secara acak setiap kali kamu memulai kuis baru, sehingga kamu dapat berlatih berulang kali.</p>
+      </div>
+      <div class="quiz-panel" id="quiz-panel">
+        <div class="quiz-progress"><span id="quiz-step">PERTANYAAN 01 / 10</span><span id="quiz-score">SKOR 0</span></div>
+        <h3 id="quiz-question">Apa fungsi utama autentikasi dua faktor?</h3>
+        <div class="quiz-options" id="quiz-options">
+          <button type="button" data-answer="0">Mempercepat koneksi internet</button>
+          <button type="button" data-answer="1">Menambah lapisan verifikasi akun</button>
+          <button type="button" data-answer="2">Menghapus seluruh data perangkat</button>
+        </div>
+        <p class="quiz-feedback" id="quiz-feedback" aria-live="polite">Pilih satu jawaban untuk melanjutkan. Setiap jawaban disertai pembahasan singkat.</p>
+        <div class="quiz-actions"><button type="button" id="quiz-next" class="impact-button" disabled>Berikutnya ↗</button><span class="quiz-bank-note">10 soal dipilih acak dari bank soal WORLD.</span></div>
+      </div>
+    </section>
+
+    <section class="explore-end">
+      <span class="kicker">WORLD / KEEP EXPLORING</span>
+      <p>Rasa ingin tahu adalah awal dari pemahaman.</p>
+      <a href="world.html#latest">KEMBALI KE BERITA TOPICS <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer class="page-footer"><span>WORLD<span class="brand-dot">.</span></span><span>INFORMATION, IN CONTEXT — 2026</span></footer>
+  <script src="script.js"></script>
+  <script src="explore.js"></script>
+</body>
+</html>
